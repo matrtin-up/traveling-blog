@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Oostende Hotel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <h2><i class="fa fa-user-circle"></i> Login</h2>
+            <form class="auth-form">
+                <div class="input-group">
+                    <i class="fa fa-envelope"></i>
+                    <input type="email" id="login-email" placeholder="Your Email" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" id="login-password" placeholder="Password" required>
+                </div>
+                <div class="remember">
+                    <label><input type="checkbox"> Remember me</label>
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button type="submit" class="auth-btn">Login</button>
+                <p class="switch-link">Don't have an account? <a href="sign-up.html">Sign Up</a></p>
+                <a href="index.html" class="back-home"><i class="fa fa-arrow-left"></i> Back to Home</a>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const loginForm = document.querySelector('.auth-form');
+
+        loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const email = document.getElementById('login-email').value;
+            const password = document.getElementById('login-password').value;
+
+            if (!email || !password) {
+                alert('Please fill all fields!');
+                return;
+            }
+
+            // SIMULATION DE CONNEXION RÉUSSIE
+            alert('Login successful! Welcome to Oostende Hotel');
+            
+            // On enregistre l'email dans la mémoire du navigateur
+            localStorage.setItem('userLoggedIn', email);
+
+            // REDIRECTION VERS LA PAGE D'ACCUEIL
+            window.location.href = "index.html";
+        });
+    </script>
+</body>
+</html>

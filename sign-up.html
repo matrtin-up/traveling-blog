@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Oostende Hotel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <h2><i class="fa fa-user-plus"></i> Create Account</h2>
+            <form class="auth-form">
+                <div class="input-group">
+                    <i class="fa fa-user"></i>
+                    <input type="text" id="signup-name" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa fa-envelope"></i>
+                    <input type="email" id="signup-email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" id="signup-pwd" placeholder="Create Password" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" id="signup-confirm" placeholder="Confirm Password" required>
+                </div>
+                <label class="terms">
+                    <input type="checkbox" id="signup-terms" required>
+                    I agree to terms and conditions
+                </label>
+                <button type="submit" class="auth-btn">Sign Up</button>
+                <p class="switch-link">Already have an account? <a href="login.html">Login</a></p>
+                <a href="index.html" class="back-home"><i class="fa fa-arrow-left"></i> Back to Home</a>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const signupForm = document.querySelector('.auth-form');
+
+        signupForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Récupération des valeurs
+            const fullName = document.getElementById('signup-name').value;
+            const email = document.getElementById('signup-email').value;
+            const password = document.getElementById('signup-pwd').value;
+            const confirmPassword = document.getElementById('signup-confirm').value;
+            const terms = document.getElementById('signup-terms').checked;
+
+            // Vérifications
+            if (!fullName || !email || !password || !confirmPassword) {
+                alert('Please fill all required fields!');
+                return;
+            }
+
+            if (password !== confirmPassword) {
+                alert('Passwords do not match!');
+                return;
+            }
+
+            if (!terms) {
+                alert('You must agree to the terms!');
+                return;
+            }
+
+            // SUCCÈS : création du compte + connexion automatique
+            alert('Account created successfully! Welcome to Oostende Hotel 🎉');
+
+            // Sauvegarde dans le navigateur
+            localStorage.setItem('userLoggedIn', email);
+            localStorage.setItem('userFullName', fullName);
+
+            // Redirection vers l'accueil
+            window.location.href = "index.html";
+        });
+    </script>
+</body>
+</html>

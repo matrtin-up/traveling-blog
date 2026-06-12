@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oostende-Travel Guide</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="header-container">
+                <a id="logo" href="#imageprincipale">Oostende</a>
+                <ul>
+                    <li><a href="#imageprincipale" class="nav-link">Home</a></li>
+                    <li><a href="#overview" class="nav-link">Destination</a></li>
+                    <li><a href="#itinerary" class="nav-link">Itinerary</a></li>
+                    <li><a href="#notes" class="nav-link">Notes</a></li>
+                    <li><a href="#guestbook" class="nav-link">Guestbook</a></li>
+                    <li><a href="#service" class="nav-link">Services</a></li>
+                    <li><a href="#book" class="btn-book">Book</a></li>
+
+                    <li class="menu-login" id="userMenu">
+                        <a href="#" id="authText">
+                            <i class="fa fa-user-circle"></i>
+                        </a>
+                        <div class="sous-menu">
+                            <a href="login.html" target="_blank">login</a>
+                            <a href="sign-up.html" target="_blank">sign-up</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <div id="imageprincipale">
+            <h1>Oostende</h1>
+            <div id="premiertrait"></div>
+            <h3>Your Holiday Destination</h3>
+        </div>
+    </header>
+
+    <!-- Module 1 : Destination Overview -->
+    <section id="overview" class="section-module">
+        <h2>Discover Our Destination</h2>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d197652.123456!2d2.9222!3d51.2209!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47dc2f1c2d7e8c51%3A0x8c7d2f3a4b5c6d7e!2zT29vc3RlbmRlLCBCZWxnaXF1ZQ!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s" 
+                width="100%" 
+                height="400" 
+                style="border:0; border-radius:12px;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-slide active">
+                    <img src="./media/arien.png" alt="Oostende Beach">
+                </div>
+                <div class="carousel-slide">
+                    <img src="./media/beach2.avif" alt="aerien View">
+                </div>
+                <div class="carousel-slide">
+                    <img src="./media/image3.jpg" alt="Natural Area">
+                </div>
+            </div>
+            <button class="carousel-btn prev"><i class="fa fa-chevron-left"></i></button>
+            <button class="carousel-btn next"><i class="fa fa-chevron-right"></i></button>
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+   <!-- Module 2 : Travel Itinerary -->
+<section id="itinerary" class="section-module">
+  <h2>Your Daily Adventure</h2>
+  
+  <div class="itinerary-cards">
+    <!-- Day 1 -->
+    <div class="itinerary-card">
+      <div class="day-badge">Day 1</div>
+      <div class="itinerary-icon">
+        <i class="fa fa-home"></i>
+      </div>
+      <h3>Arrival & Check-in</h3>
+      <p class="time">All day</p>
+      <p class="desc">Welcome at the reception, room allocation and rest after your journey. Settle in and enjoy your cozy accommodation.</p>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="itinerary-card">
+      <div class="day-badge">Day 2</div>
+      <div class="itinerary-icon">
+       <i class="fa fa-tree"></i>
+      </div>
+      <h3>Beach Walk & Relaxation</h3>
+      <p class="time">09:00 – 17:00</p>
+      <p class="desc">Stroll along the sandy beach, enjoy swimming, sunbathing and a lovely picnic by the seaside. Pure relaxation!</p>
+    </div>
+
+    <!-- Day 3 -->
+    <div class="itinerary-card">
+      <div class="day-badge">Day 3</div>
+      <div class="itinerary-icon">
+        <i class="fa fa-paw"></i>
+      </div>
+      <h3>Zoo Visit & Family Fun</h3>
+      <p class="time">10:00 – 16:00</p>
+      <p class="desc">Family trip to the zoo, discover local wildlife and enjoy fun activities for all ages. A perfect day out!</p>
+    </div>
+  </div>
+</section>
+
+    <!-- Module 3 : Travel Notes -->
+    <section id="notes" class="section-module">
+        <h2>Travel Stories & Experiences</h2>
+        <div class="notes-grid" id="notesContainer">
+        </div>
+    </section>
+
+    <!-- Module 4 : Guestbook -->
+    <section id="guestbook" class="section-module">
+        <h2>Traveler Guestbook</h2>
+        <div class="guestbook-wrapper">
+            <form id="guestbookForm">
+                <input type="text" id="nickname" placeholder="Your Name or Nickname" required>
+                <textarea id="message" placeholder="Share your experience..." required></textarea>
+                <p class="warn-text" id="warnMsg" style="display:none; color:red;">Please fill in all fields!</p>
+                <button type="submit">Post Your Comment</button>
+            </form>
+
+            <div class="messages-list" id="messagesList">
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodation Presentation -->
+    <section id="presentationl" >
+        <div class="textintro" id="service">
+            <h2>Our Facilities & Amenities</h2>
+            <p>Our accommodation offers comfortable surroundings and practical services for a wonderful stay in Oostende. Explore our spaces and amenities designed for all travelers.</p>
+        </div>
+        <div id="presentation" >
+            <div class="imagepresentation"  >
+                <h4>Dining Area</h4>
+                <a href="#"><img src="./media/ketchen.png" alt="Dining Area" height="200px"></a>
+            </div>
+            <div class="imagepresentation">
+                <h4>Reception</h4>
+                <a href="#"><img src="./media/receptionn area.png" alt="Reception" height="200px"></a>
+            </div>
+            <div class="imagepresentation">
+                <h4>Guest Room</h4>
+                <a href="#"><img src="./media/room.png" alt="Guest Room" height="200px"></a>
+            </div>
+            <div class="imagepresentation">
+                <h4>Outdoor Spaces</h4>
+                <a href="#"><img src="./media/arien.png" alt="Outdoor Area" height="200px"></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Must-See Attractions -->
+    <section id="toursime">
+        <h2>Top Attractions</h2>
+        <div class="discover-grid">
+            <div class="discover-card">
+                <div class="card-img" id="ocean"></div>
+                <div class="card-text">
+                    <h3>Atlantic Ocean</h3>
+                    <p>Stunning ocean views, a perfect spot to relax and enjoy beautiful coastal landscapes.</p>
+                </div>
+            </div>
+            <div class="discover-card">
+                <div class="card-img" id="play"></div>
+                <div class="card-text">
+                    <h3>Recreation Area</h3>
+                    <p>Safe playground for children, ideal for families during your stay.</p>
+                </div>
+            </div>
+            <div class="discover-card">
+                <div class="card-img" id="nature"></div>
+                <div class="card-text">
+                    <h3>Zoo Park</h3>
+                    <p>Popular tourist site with a wide variety of animals, fun and educational for everyone.</p>
+                </div>
+            </div>
+            <div class="discover-card">
+                <div class="card-img" id="galerie"></div>
+                <div class="card-text">
+                    <h3>Sandy Beach</h3>
+                    <p>Easy-to-reach beach for swimming, sunbathing and relaxing walks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================== BOOK YOUR STAY ====================== -->
+<section id="book" class="section-module" style="background: #fff9e8;">
+  <h2>Book Your Stay</h2>
+
+  <div class="booking-container">
+    <form id="bookingForm">
+      <div class="booking-grid">
+        <div class="booking-input">
+          <i class="fa fa-user"></i>
+          <input type="text" id="name" placeholder="Your Full Name" required>
+        </div>
+        <div class="booking-input">
+          <i class="fa fa-envelope"></i>
+          <input type="email" id="email" placeholder="Your Email" required>
+        </div>
+        <div class="booking-input">
+          <i class="fa fa-bed"></i>
+          <select id="room" required>
+            <option value="">Room Type</option>
+            <option value="Single Room">Single Room</option>
+            <option value="Double Room">Double Room</option>
+            <option value="Family Room">Family Room</option>
+            <option value="Suite">Suite</option>
+          </select>
+        </div>
+        <div class="booking-input">
+          <i class="fa fa-calendar"></i>
+          <input type="date" id="checkin" required>
+        </div>
+        <div class="booking-input">
+          <i class="fa fa-calendar-times-o"></i>
+          <input type="date" id="checkout" required>
+        </div>
+        <div class="booking-input">
+          <i class="fa fa-users"></i>
+          <input type="number" id="guests" min="1" max="6" placeholder="Guests" required>
+        </div>
+      </div>
+
+      <textarea id="message" placeholder="Special requests (optional)"></textarea>
+      <button type="submit" class="book-btn">Confirm Booking</button>
+    </form>
+  </div>
+</section>
+
+ <!-- Modale Profil & Réservations -->
+<!-- MODALE PROFIL -->
+<div id="profileModal" class="modal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h2>My Profile & Réservations</h2>
+
+    <div class="profile-card">
+      <h3><i class="fa fa-user-circle"></i> Welcome, <span id="profileName"></span></h3>
+      <p id="profileEmail"></p>
+    </div>
+
+    <div class="bookings-card">
+      <h3><i class="fa fa-list-alt"></i> My Booking History</h3>
+      <div id="bookingHistoryContent">
+        <p>No booking yet. Book your stay now!</p>
+      </div>
+      <button id="cancelBookingBtn" class="cancel-btn" style="display: none;">Cancel My Booking</button>
+    </div>
+  </div>
+</div>
+</div>
+
+
+    <!-- Contact & Booking Footer -->
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <form action="martin@gmail.com" >
+            <input type="text" placeholder="Your Full Name">
+            <input type="email" placeholder="Your Email Address">
+            <textarea name="" id="" placeholder="Your questions or requests"></textarea>
+            <button>Send Message</button>
+        </form>
+        <div id="deuxiemetrait"></div>
+        <div id="copyrighteticons">
+            <div id="copyrigth">
+                <span>&#169;2026 Oostende | All Rights Reserved</span>
+            </div>
+            <div id="icons">
+                <a href="http://www.facebook.com" target="_blank"><i class="fa fa-facebook"></i> </a>
+                <a href="http://twitter.com" target="_blank"><i class="fa fa-twitter"></i> </a>
+                <a href="http://youtube.com" target="_blank"><i class="fa fa-youtube"></i> </a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backTop">↑</button>
+
+   
+
+    <script src="js/script.js"></script>
+</body>
+</html>
